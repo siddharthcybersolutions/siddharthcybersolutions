@@ -26,7 +26,7 @@ export default function Contact() {
       await new Promise((resolve) => setTimeout(resolve, 1500));
       setSubmitStatus("success");
       setFormData({ name: "", email: "", company: "", message: "" });
-    } catch (error) {
+        } catch {
       setSubmitStatus("error");
     } finally {
       setIsSubmitting(false);
