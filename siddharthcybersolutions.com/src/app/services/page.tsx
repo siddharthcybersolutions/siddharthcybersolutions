@@ -16,7 +16,7 @@ export default function Services() {
               <h2 className="text-3xl font-bold mb-6">Security Audit</h2>
               <p className="text-gray-300 mb-6">
                 Our comprehensive security audit service provides a thorough
-                assessment of your organization's security posture. We identify
+                assessment of your organization&apos;s security posture. We identify
                 vulnerabilities, evaluate risks, and provide actionable
                 recommendations.
               </p>
